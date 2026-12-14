@@ -13,6 +13,7 @@ A free study hub with twelve calm learning tracks, each a 5 to 6 hour sprint acr
 ## 🗂️ Files
 
 - `index.html`, `styles.css`, `app.js`: the page, its bright pastel design, and its behavior
+- `library.html`, `library.css`: one calm page that lists every free lab campus and the 13 study videos, with links to the source and downloads
 - `data/tracks.json`: all track content; edit this file to add or update a track
 
 Progress, pins, and the chosen track are saved only in each visitor's own browser.
